@@ -1,6 +1,6 @@
-Build: `mvn clean package`
+- Build: `mvn clean package`
 
-Könyv lehívásához: `/pvpvedelem book <időtartam>`
+- Könyv lehívásához: `/pvpvedelem book <időtartam>`
 - Könyv adásához: `/pvpvedelem book <időtartam> <játékosnév>`
 Bossbar
 
