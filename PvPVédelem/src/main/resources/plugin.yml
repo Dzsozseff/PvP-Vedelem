@@ -1,0 +1,11 @@
+name: PvPVedelem
+version: 1.0
+main: joci12_.PvPVedelemPlugin
+api-version: '1.21'
+author: joci12_
+commands:
+  pvpvedelem:
+    description: PvP védelem könyv lekérése
+    usage: /pvpvedelem [book] [perc]
+    permission: pvpvedelem.use
+    permission-message: "§cNincs jogosultságod ehhez a parancshoz!"

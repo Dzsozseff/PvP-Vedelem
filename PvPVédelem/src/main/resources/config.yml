@@ -1,0 +1,15 @@
+default_settings:
+  default_minutes: 10
+  book_name: "&c&lPvP Védelem Könyv"
+  book_lore:
+    - "&7Jobb klikkelj a használathoz!"
+    - "&eIdőtartam: &f{minutes} perc"
+  messages:
+    given: "&aKaptál egy &e{minutes} perces &aPvP védelem könyvet!"
+    given_other: "&aAdtál &f{player} &ajátékosnak egy &e{minutes} perces &aPvP védelem könyvet!"
+    activated: "&aAktiváltad a PvP védelmet &e{minutes} percre&a!"
+    already_protected: "&cMár aktív rajtad a PvP védelem!"
+    attacker_blocked: "&cEzt a játékost jelenleg PvP védelem óvja!"
+    expired: "&eA PvP védelmed lejárt!"
+    invalid_number: "&cÉrvényes, pozitív percet adj meg!"
+    player_not_found: "&cA megadott játékos nem érhető el!"
